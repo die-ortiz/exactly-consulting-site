@@ -947,6 +947,35 @@ footer .ft-brand .logo img{height:60px}
 .kpis b{white-space:nowrap}
 @media(min-width:981px) and (max-width:1200px){.kpis b{font-size:1.85rem}.kpis li{padding-right:16px;margin-right:16px}}
 .kpis .kl{height:34px}.kpis .kl[alt="ACI World"]{height:44px}.kpis .kl[alt=IATA]{height:40px}
+/* v9 entrega 2: advisory con carrusel de logos y speaking */
+#boards .bhead{grid-template-columns:minmax(0,1fr)}
+#boards .bhead .lede{max-width:70ch}
+.marq{position:relative;display:flex;flex-direction:column;gap:14px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mq-row{list-style:none;margin:0;padding:0;display:flex;width:max-content;gap:14px;animation:mq var(--mqd,60s) linear infinite}
+.mq-rev{animation-direction:reverse}
+.marq:hover .mq-row{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 7px))}}
+.mq-row li,.spk li{flex:0 0 auto;display:grid;place-items:center;height:96px;min-width:190px;padding:0 30px;background:#fff;border:1px solid var(--line);border-radius:6px;transition:border-color .3s}
+.mq-row li:hover,.spk li:hover{border-color:var(--amber)}
+.mq-l{display:block;height:34px;width:auto;max-width:150px;object-fit:contain;filter:brightness(0);opacity:.6;transition:opacity .3s}
+.mq-row li:hover .mq-l,.spk li:hover .mq-l{opacity:.9}
+.mq-t{font:400 1.3rem/1.1 var(--serif);color:var(--ink);opacity:.72;white-space:nowrap;text-align:center}
+.m-adb{height:42px}.m-bcg{height:36px}.m-ama{height:24px}.m-exo{height:34px}.m-gal{height:26px}.m-air{height:50px}.m-ita{height:40px}.m-cir{height:30px}.m-hon{height:30px}
+.m-atag{height:44px}.m-her{height:40px}.m-vie{height:36px}.m-hkg{height:46px}.m-copa{height:22px;max-width:170px}.m-caas{height:44px}.m-apg{height:40px}
+.spk-lede{margin:-4px 0 18px;color:var(--steel);font-size:1.05rem;max-width:60ch}
+.spk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.spk li{min-width:0;padding:0 18px}
+.spk .mq-t{font-size:1.15rem;white-space:normal}
+.m-waf{height:50px}.m-das{height:38px}.m-iata{height:74px}.m-aci{height:62px}.m-canso{height:76px;max-width:150px}.m-alta{height:32px}.m-hkg{height:52px}.m-caas{height:50px}
+@media(max-width:980px){.spk{gap:10px}.spk li{padding:0 10px}.spk .mq-l{max-width:110px}.spk .mq-t{font-size:1rem}}
+@media(max-width:700px){.spk{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.mq-row li{height:78px;min-width:150px;padding:0 22px}.mq-l{max-width:120px}.spk{grid-template-columns:1fr 1fr;gap:10px}.spk li{height:80px}.spk .mq-t{font-size:1.02rem}}
+@media(prefers-reduced-motion:reduce){.mq-row{animation:none;flex-wrap:wrap;width:auto}.marq{-webkit-mask-image:none;mask-image:none}.mq-row [aria-hidden]{display:none}}
+/* v9 entrega 2: logos en educacion */
+#boards .creds .el{display:block;height:40px;width:auto;max-width:160px;object-fit:contain;object-position:left center;margin-bottom:10px;filter:brightness(0);opacity:.6}
+#boards .creds .el-usp{height:46px}#boards .creds .el-puc{height:40px}#boards .creds .el-kel{height:42px}
+#boards .creds .el-ph{height:40px}
+#boards .creds li::before{top:22px}
 </style></head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><div class="lw"><img src="img/brand/exactly-logo-white.svg" alt="" width="525" height="184" class="lw-img"><span class="lbar"></span></div></div>
@@ -1061,29 +1090,23 @@ footer .ft-brand .logo img{height:60px}
 </div>
 <section id="boards"><div class="wrap">
 <div class="bhead"><div><p class="eye">Advisory &amp; governance</p><h2>Trusted by the industry’s leaders.</h2>
-<p class="lede">Senior advisory and governance roles across consulting, technology, fuel, insurance and airport systems.</p></div>
-<ul class="bstats"><li><b>8</b><span>current senior advisory and board roles</span></li><li><b>5</b><span>sectors: consulting, technology, fuel, insurance and airport systems</span></li></ul></div>
-<h3 class="bsub">Senior advisor</h3>
-<ul class="adv-cards">
-<li class="feat"><img src="img/logos/adb.svg" alt="ADB Safegate" class="l-adb"><span class="tag">Co-chair, Advisory Board</span><p>Shaping the future aviation regulatory framework for new technologies.</p></li>
-<li><img src="img/logos/bcg.svg" alt="BCG" class="l-bcg"><span class="tag">Senior advisor</span><p>Transport, cities and infrastructure projects.</p></li>
-<li><img src="img/logos/amadeus.svg" alt="Amadeus" class="l-ama"><span class="tag">Senior advisor</span><p>Airports and the full travel journey.</p></li>
-<li><img src="img/logos/exolum.svg" alt="Exolum" class="l-exo"><span class="tag">Senior advisor</span><p>Fuel infrastructure for aviation.</p></li>
-<li><img src="img/logos/gallagher.svg" alt="Gallagher" class="l-gal"><span class="tag">Senior advisor</span><p>Insurance, risk and resilience for aviation.</p></li>
-</ul>
-<h3 class="bsub">Boards &amp; advisory boards</h3>
-<ul class="blist">
-<li><a href="https://airlinkflight.org/" target="_blank" rel="noopener"><span class="bn"><img src="img/logos/airlink.png" alt="Airlink" class="bl bl-airlink"></span><span class="bd">Supporting communities in crisis</span><span class="by">2026 – present</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.itaerea.com/" target="_blank" rel="noopener"><span class="bn"><img src="img/logos/itaerea.png" alt="ITAerea" class="bl bl-itaerea"></span><span class="bd">Aeronautical business school</span><span class="by">2025 – present</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.cirium.com/" target="_blank" rel="noopener"><span class="bn"><img src="img/logos/cirium.png" alt="Cirium" class="bl bl-cirium"></span><span class="bd">Aviation analytics</span><span class="by">2019 – present</span><span class="ar" aria-hidden="true">↗</span></a></li>
-</ul>
-<div class="bprev"><span>Previous</span><ul><li><img src="img/logos/honeywell.svg" alt="Honeywell Building Technologies" class="pl pl-hon"><em>2021 – 2025</em></li><li><img src="img/logos/atag.svg" alt="ATAG, Air Transport Action Group" class="pl pl-atag"><em>2020 – 2024</em></li><li><img src="img/logos/hermes.png" alt="Hermes Air Transport Organisation" class="pl pl-her"><em>2019 – 2021</em></li></ul></div>
+<p class="lede">Board member and senior advisor, past and present, in advisory and governance roles across the industry and with governments: consulting, technology, infrastructure, concessions, fuel, insurance, route development, non-aeronautical revenue and airport systems.</p></div></div>
+<h3 class="bsub">Organisations he has served</h3>
+<div class="marq" role="region" aria-label="Organisations Luis Felipe has served as board member or senior advisor">
+<ul class="mq-row"><li><img src="img/logos/adb.svg" alt="ADB Safegate" class="mq-l m-adb" loading="lazy"></li><li><img src="img/logos/bcg.svg" alt="BCG" class="mq-l m-bcg" loading="lazy"></li><li><img src="img/logos/amadeus.svg" alt="Amadeus" class="mq-l m-ama" loading="lazy"></li><li><img src="img/logos/exolum.svg" alt="Exolum" class="mq-l m-exo" loading="lazy"></li><li><img src="img/logos/gallagher.svg" alt="Gallagher" class="mq-l m-gal" loading="lazy"></li><li><img src="img/logos/airlink.png" alt="Airlink" class="mq-l m-air" loading="lazy"></li><li><img src="img/logos/itaerea.png" alt="ITAérea" class="mq-l m-ita" loading="lazy"></li><li><img src="img/logos/cirium.png" alt="Cirium" class="mq-l m-cir" loading="lazy"></li><li><img src="img/logos/honeywell.svg" alt="Honeywell" class="mq-l m-hon" loading="lazy"></li></ul>
+<ul class="mq-row mq-rev"><li><img src="img/logos/atag.svg" alt="ATAG, Air Transport Action Group" class="mq-l m-atag" loading="lazy"></li><li><img src="img/logos/hermes.png" alt="Hermes Air Transport Organisation" class="mq-l m-her" loading="lazy"></li><li><img src="img/logos/vienna-airport.svg" alt="Vienna Airport" class="mq-l m-vie" loading="lazy"></li><li><img src="img/logos/hong-kong-airport.svg" alt="Hong Kong International Airport" class="mq-l m-hkg" loading="lazy"></li><li><img src="img/logos/copa-airlines.png" alt="Copa Airlines" class="mq-l m-copa" loading="lazy"></li><li><img src="img/logos/caas.png" alt="Civil Aviation Authority of Singapore" class="mq-l m-caas" loading="lazy"></li><li><img src="img/logos/apg-airlines.png" alt="APG Airlines" class="mq-l m-apg" loading="lazy"></li><li class="mq-t" data-pending>Value Group</li></ul>
+</div>
+<h3 class="bsub">Speaking engagements</h3>
+<p class="spk-lede">Keynotes, panels and moderation at leading aviation and government forums worldwide.</p>
+<ul class="spk"><li class="mq-t" data-pending>World Governments Summit</li><li class="mq-t">ICAO</li><li class="mq-t" data-pending>Routes</li><li><img src="img/logos/world-aviation-festival.png" alt="World Aviation Festival" class="mq-l m-waf" loading="lazy"></li><li><img src="img/logos/dubai-airshow.svg" alt="Dubai Airshow" class="mq-l m-das" loading="lazy"></li><li class="mq-t" data-pending>Singapore Airshow</li><li><img src="img/logos/iata.svg" alt="IATA" class="mq-l m-iata" loading="lazy"></li><li><img src="img/logos/aci-world.png" alt="ACI World" class="mq-l m-aci" loading="lazy"></li><li><img src="img/logos/canso.svg" alt="CANSO" class="mq-l m-canso" loading="lazy"></li><li><img src="img/logos/alta.png" alt="ALTA" class="mq-l m-alta" loading="lazy"></li></ul>
 <h3 class="bsub">Education</h3>
 <div class="edu-grid">
-<figure class="edu-feat"><img loading="lazy" src="img/p025.jpg" alt="Receiving the International Board Certificate at Swiss Board School" width="1500" height="1000"><figcaption><span class="dg">International Board Certificate</span><b>Swiss Board School</b><span class="ct">Switzerland</span></figcaption></figure>
+<figure class="edu-feat"><img loading="lazy" src="img/p025.jpg" alt="Receiving the International Board Certificate at Swiss Board School" width="1500" height="1000"><figcaption><span class="dg">International Board Certificate</span><b>Swiss Board School</b><span class="ct">With the University of St. Gallen and the University of Lausanne · Switzerland</span></figcaption></figure>
 <ul class="creds">
-<li><span class="dg">Post-MBA</span><b>Kellogg School of Management</b><span class="ct">USA</span></li>
-<li><span class="dg">MBA</span><b>Fundação Dom Cabral</b><span class="ct">Brazil</span></li>
-<li><span class="dg">Postgraduate diploma</span><b>University of São Paulo</b><span class="ct">Financial management · Brazil</span></li>
-<li><span class="dg">BSc</span><b>PUC-Rio</b><span class="ct">Chemical engineering · Brazil</span></li>
+<li><img class="el el-kel" src="img/logos/kellogg.svg" alt="" loading="lazy"><span class="dg">Post-MBA</span><b>Kellogg School of Management</b><span class="ct">USA</span></li>
+<li><span class="el el-ph" aria-hidden="true"></span><span class="dg">MBA</span><b>Fundação Dom Cabral</b><span class="ct">Brazil</span></li>
+<li><img class="el el-usp" src="img/logos/usp.png" alt="" loading="lazy"><span class="dg">Postgraduate diploma</span><b>University of São Paulo</b><span class="ct">Financial management · Brazil</span></li>
+<li><img class="el el-puc" src="img/logos/puc-rio.svg" alt="" loading="lazy"><span class="dg">BSc</span><b>PUC-Rio</b><span class="ct">Chemical engineering · Brazil</span></li>
 </ul>
 </div>
 </div></section>
@@ -1413,4 +1436,6 @@ function chk(){if(c.classList.contains('go')){removeEventListener('scroll',chk);
  addEventListener('resize',u);u();
 })();</script>
 
+<script>/* v9 entrega 2: carrusel continuo de logos (duplica cada fila para el bucle) */
+(function(){document.querySelectorAll('.mq-row').forEach(function(r){var items=[].slice.call(r.children);items.forEach(function(li){var c=li.cloneNode(true);c.setAttribute('aria-hidden','true');r.appendChild(c)});function sp(){var w=r.scrollWidth/2;r.style.setProperty('--mqd',Math.max(30,w/45)+'s')}sp();addEventListener('load',sp)})})();</script>
 </body></html>
