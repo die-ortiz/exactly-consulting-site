@@ -986,7 +986,20 @@ footer .ft-brand .logo img{height:60px}
 .spk li:hover .mq-l{opacity:1}
 /* carrusel a color; los logos que solo existen en blanco van en oscuro */
 .mq-row .mq-l{filter:none;opacity:1}
-.mq-row .m-bcg,.mq-row .m-ama,.mq-row .m-air,.mq-row .m-val{filter:brightness(0);opacity:.85}
+.mq-row .m-ama,.mq-row .m-air,.mq-row .m-val{filter:brightness(0);opacity:.85}
+/* track record en tarjetas con mas aire: 3 arriba, 2 abajo */
+#results .kpis{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;border-top:0;margin-top:clamp(36px,4vw,56px)}
+#results .kpis::before{display:none}
+#results .kpis li{grid-column:span 2;display:flex;flex-direction:column;margin:0;padding:32px 32px 30px;background:#fff;border:1px solid var(--line);border-radius:8px;transition:border-color .3s,transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,opacity .9s}
+#results .kpis li:nth-child(n+4){grid-column:span 3}
+#results .kpis li:hover{border-color:var(--amber);transform:translateY(-4px);box-shadow:0 18px 40px -26px rgba(13,26,43,.45)}
+#results .kpis .kl{height:38px;max-width:120px;margin-bottom:26px}
+#results .kpis .kl[alt=IATA]{height:50px;margin-bottom:14px}
+#results .kpis .kl[alt="ACI World"]{height:52px;margin-bottom:12px}
+#results .kpis b{font-size:clamp(2.6rem,3.6vw,3.5rem)}
+#results .kpis span{margin-top:14px;font-size:1.06rem;line-height:1.55;max-width:34ch}
+@media(max-width:980px){#results .kpis{grid-template-columns:1fr 1fr;gap:16px}#results .kpis li,#results .kpis li:nth-child(n+4){grid-column:auto;padding:26px 24px}#results .kpis li:last-child{grid-column:1/-1}}
+@media(max-width:560px){#results .kpis{grid-template-columns:1fr;gap:12px}#results .kpis li{padding:24px 22px}#results .kpis .kl{margin-bottom:18px}}
 </style></head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><div class="lw"><img src="img/brand/exactly-logo-white.svg" alt="" width="525" height="184" class="lw-img"><span class="lbar"></span></div></div>
@@ -1018,7 +1031,7 @@ footer .ft-brand .logo img{height:60px}
 <h2>Results, not just titles.</h2>
 <ul class="kpis">
 <li><img class="kl" src="img/logos/shell.svg" alt="Shell"><b>12 years</b><span>at Shell Aviation, across several locations and three countries</span></li>
-<li><img class="kl" src="img/logos/iata.svg" alt="IATA"><b>USD 3.5B</b><span>saved for airlines on fuel, airport and ATC charges at IATA</span></li>
+<li><img class="kl" src="img/logos/iata-color.png" alt="IATA"><b>USD 3.5B</b><span>saved for airlines on fuel, airport and ATC charges at IATA</span></li>
 <li><img class="kl" src="img/logos/alta.png" alt="ALTA"><b>+300%</b><span>revenue growth at ALTA in three years</span></li>
 <li><img class="kl" src="img/logos/aci-world.png" alt="ACI World"><b>650+</b><span>members in the Airport Health Accreditation programme, launched at ACI World</span></li>
 <li><img class="kl" src="img/logos/aci-world.png" alt="ACI World"><b>2,120</b><span>airport members in 170 countries, led at ACI World</span></li>
@@ -1104,7 +1117,7 @@ footer .ft-brand .logo img{height:60px}
 <p class="lede">Board member and senior advisor, past and present, in advisory and governance roles across the industry and with governments: consulting, technology, infrastructure, concessions, fuel, insurance, route development, non-aeronautical revenue and airport systems.</p></div></div>
 <h3 class="bsub">Organisations he has served</h3>
 <div class="marq" role="region" aria-label="Organisations Luis Felipe has served as board member or senior advisor">
-<ul class="mq-row"><li><img src="img/logos/adb-color.png" alt="ADB Safegate" class="mq-l m-adb" loading="lazy"></li><li><img src="img/logos/bcg.svg" alt="BCG" class="mq-l m-bcg" loading="lazy"></li><li><img src="img/logos/amadeus.svg" alt="Amadeus" class="mq-l m-ama" loading="lazy"></li><li><img src="img/logos/exolum-color.png" alt="Exolum" class="mq-l m-exo" loading="lazy"></li><li><img src="img/logos/gallagher-color.png" alt="Gallagher" class="mq-l m-gal" loading="lazy"></li><li><img src="img/logos/airlink.png" alt="Airlink" class="mq-l m-air" loading="lazy"></li><li><img src="img/logos/itaerea.png" alt="ITAérea" class="mq-l m-ita" loading="lazy"></li><li><img src="img/logos/cirium.png" alt="Cirium" class="mq-l m-cir" loading="lazy"></li><li><img src="img/logos/honeywell.svg" alt="Honeywell" class="mq-l m-hon" loading="lazy"></li></ul>
+<ul class="mq-row"><li><img src="img/logos/adb-color.png" alt="ADB Safegate" class="mq-l m-adb" loading="lazy"></li><li><img src="img/logos/bcg-color.png" alt="BCG" class="mq-l m-bcg" loading="lazy"></li><li><img src="img/logos/amadeus.svg" alt="Amadeus" class="mq-l m-ama" loading="lazy"></li><li><img src="img/logos/exolum-color.png" alt="Exolum" class="mq-l m-exo" loading="lazy"></li><li><img src="img/logos/gallagher-color.png" alt="Gallagher" class="mq-l m-gal" loading="lazy"></li><li><img src="img/logos/airlink.png" alt="Airlink" class="mq-l m-air" loading="lazy"></li><li><img src="img/logos/itaerea.png" alt="ITAérea" class="mq-l m-ita" loading="lazy"></li><li><img src="img/logos/cirium.png" alt="Cirium" class="mq-l m-cir" loading="lazy"></li><li><img src="img/logos/honeywell.svg" alt="Honeywell" class="mq-l m-hon" loading="lazy"></li></ul>
 <ul class="mq-row mq-rev"><li><img src="img/logos/atag.svg" alt="ATAG, Air Transport Action Group" class="mq-l m-atag" loading="lazy"></li><li><img src="img/logos/hermes.png" alt="Hermes Air Transport Organisation" class="mq-l m-her" loading="lazy"></li><li><img src="img/logos/vienna-airport.svg" alt="Vienna Airport" class="mq-l m-vie" loading="lazy"></li><li><img src="img/logos/hong-kong-airport.svg" alt="Hong Kong International Airport" class="mq-l m-hkg" loading="lazy"></li><li><img src="img/logos/copa-airlines.png" alt="Copa Airlines" class="mq-l m-copa" loading="lazy"></li><li><img src="img/logos/caas.png" alt="Civil Aviation Authority of Singapore" class="mq-l m-caas" loading="lazy"></li><li><img src="img/logos/apg-airlines.png" alt="APG Airlines" class="mq-l m-apg" loading="lazy"></li><li><img src="img/logos/value-group.png" alt="Value Group" class="mq-l m-val" loading="lazy"></li></ul>
 </div>
 <h3 class="bsub">Speaking engagements</h3>
