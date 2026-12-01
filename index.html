@@ -961,25 +961,32 @@ footer .ft-brand .logo img{height:60px}
 .mq-row li:hover .mq-l,.spk li:hover .mq-l{opacity:.9}
 .mq-t{font:400 1.3rem/1.1 var(--serif);color:var(--ink);opacity:.72;white-space:nowrap;text-align:center}
 .m-adb{height:42px}.m-bcg{height:36px}.m-ama{height:24px}.m-exo{height:34px}.m-gal{height:26px}.m-air{height:50px}.m-ita{height:40px}.m-cir{height:30px}.m-hon{height:30px}
-.m-atag{height:44px}.m-her{height:40px}.m-vie{height:36px}.m-hkg{height:46px}.m-copa{height:22px;max-width:170px}.m-caas{height:44px}.m-apg{height:40px}
+.m-atag{height:44px}.m-her{height:40px}.m-vie{height:36px}.m-hkg{height:46px}.m-copa{height:30px;max-width:170px}.m-caas{height:44px}.m-apg{height:40px}.m-val{height:18px;max-width:170px}
 .spk-lede{margin:-4px 0 18px;color:var(--steel);font-size:1.05rem;max-width:60ch}
 .spk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .spk li{min-width:0;padding:0 18px}
 .spk .mq-t{font-size:1.15rem;white-space:normal}
-.m-waf{height:50px}.m-das{height:38px}.m-iata{height:74px}.m-aci{height:62px}.m-canso{height:76px;max-width:150px}.m-alta{height:32px}.m-hkg{height:52px}.m-caas{height:50px}
+.m-waf{height:50px}.m-das{height:38px}.m-iata{height:50px}.m-aci{height:76px}.m-canso{height:76px;max-width:150px}.m-alta{height:32px}.m-routes{height:26px}.m-wgs{height:32px}.m-sga{height:38px}.m-icao{height:62px}.m-hkg{height:52px}.m-caas{height:50px}
 @media(max-width:980px){.spk{gap:10px}.spk li{padding:0 10px}.spk .mq-l{max-width:110px}.spk .mq-t{font-size:1rem}}
 @media(max-width:700px){.spk{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.mq-row li{height:78px;min-width:150px;padding:0 22px}.mq-l{max-width:120px}.spk{grid-template-columns:1fr 1fr;gap:10px}.spk li{height:80px}.spk .mq-t{font-size:1.02rem}}
 @media(prefers-reduced-motion:reduce){.mq-row{animation:none;flex-wrap:wrap;width:auto}.marq{-webkit-mask-image:none;mask-image:none}.mq-row [aria-hidden]{display:none}}
 /* v9 entrega 2: logos en educacion */
-#boards .creds .el{display:block;height:40px;width:auto;max-width:160px;object-fit:contain;object-position:left center;margin-bottom:10px;filter:brightness(0);opacity:.6}
-#boards .creds .el-usp{height:46px}#boards .creds .el-puc{height:40px}#boards .creds .el-kel{height:52px;margin-bottom:6px}
+#boards .creds .el{display:block;height:40px;width:auto;max-width:160px;object-fit:contain;object-position:left center;margin-bottom:10px}
+#boards .creds .el-usp{height:44px;max-width:170px}#boards .creds .el-puc{height:58px;margin-bottom:6px}#boards .creds .el-kel{height:52px;margin-bottom:6px}
 #boards .creds .el-fdc{height:38px}
 #boards .creds li::before{top:22px}
 /* logo de Exactly en "Led and served at" a la par de los demas */
 .hbar img.hb-ex{height:36px;opacity:.9}
 @media(max-width:900px){.hbar img.hb-ex{height:30px}}
 @media(min-width:561px) and (max-width:900px){.hbar div{flex-wrap:nowrap;justify-content:space-between}.hbar img.hb-ex{margin:0}}
+/* speaking engagements a color (ALTA y ACI solo existen en blanco: van en oscuro) */
+.spk .mq-l{filter:none;opacity:1}
+.spk .m-alta{filter:brightness(0);opacity:.85}
+.spk li:hover .mq-l{opacity:1}
+/* carrusel a color; los logos que solo existen en blanco van en oscuro */
+.mq-row .mq-l{filter:none;opacity:1}
+.mq-row .m-adb,.mq-row .m-bcg,.mq-row .m-ama,.mq-row .m-exo,.mq-row .m-gal,.mq-row .m-air,.mq-row .m-val{filter:brightness(0);opacity:.85}
 </style></head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><div class="lw"><img src="img/brand/exactly-logo-white.svg" alt="" width="525" height="184" class="lw-img"><span class="lbar"></span></div></div>
@@ -1098,11 +1105,11 @@ footer .ft-brand .logo img{height:60px}
 <h3 class="bsub">Organisations he has served</h3>
 <div class="marq" role="region" aria-label="Organisations Luis Felipe has served as board member or senior advisor">
 <ul class="mq-row"><li><img src="img/logos/adb.svg" alt="ADB Safegate" class="mq-l m-adb" loading="lazy"></li><li><img src="img/logos/bcg.svg" alt="BCG" class="mq-l m-bcg" loading="lazy"></li><li><img src="img/logos/amadeus.svg" alt="Amadeus" class="mq-l m-ama" loading="lazy"></li><li><img src="img/logos/exolum.svg" alt="Exolum" class="mq-l m-exo" loading="lazy"></li><li><img src="img/logos/gallagher.svg" alt="Gallagher" class="mq-l m-gal" loading="lazy"></li><li><img src="img/logos/airlink.png" alt="Airlink" class="mq-l m-air" loading="lazy"></li><li><img src="img/logos/itaerea.png" alt="ITAérea" class="mq-l m-ita" loading="lazy"></li><li><img src="img/logos/cirium.png" alt="Cirium" class="mq-l m-cir" loading="lazy"></li><li><img src="img/logos/honeywell.svg" alt="Honeywell" class="mq-l m-hon" loading="lazy"></li></ul>
-<ul class="mq-row mq-rev"><li><img src="img/logos/atag.svg" alt="ATAG, Air Transport Action Group" class="mq-l m-atag" loading="lazy"></li><li><img src="img/logos/hermes.png" alt="Hermes Air Transport Organisation" class="mq-l m-her" loading="lazy"></li><li><img src="img/logos/vienna-airport.svg" alt="Vienna Airport" class="mq-l m-vie" loading="lazy"></li><li><img src="img/logos/hong-kong-airport.svg" alt="Hong Kong International Airport" class="mq-l m-hkg" loading="lazy"></li><li><img src="img/logos/copa-airlines.png" alt="Copa Airlines" class="mq-l m-copa" loading="lazy"></li><li><img src="img/logos/caas.png" alt="Civil Aviation Authority of Singapore" class="mq-l m-caas" loading="lazy"></li><li><img src="img/logos/apg-airlines.png" alt="APG Airlines" class="mq-l m-apg" loading="lazy"></li><li class="mq-t" data-pending>Value Group</li></ul>
+<ul class="mq-row mq-rev"><li><img src="img/logos/atag.svg" alt="ATAG, Air Transport Action Group" class="mq-l m-atag" loading="lazy"></li><li><img src="img/logos/hermes.png" alt="Hermes Air Transport Organisation" class="mq-l m-her" loading="lazy"></li><li><img src="img/logos/vienna-airport.svg" alt="Vienna Airport" class="mq-l m-vie" loading="lazy"></li><li><img src="img/logos/hong-kong-airport.svg" alt="Hong Kong International Airport" class="mq-l m-hkg" loading="lazy"></li><li><img src="img/logos/copa-airlines.png" alt="Copa Airlines" class="mq-l m-copa" loading="lazy"></li><li><img src="img/logos/caas.png" alt="Civil Aviation Authority of Singapore" class="mq-l m-caas" loading="lazy"></li><li><img src="img/logos/apg-airlines.png" alt="APG Airlines" class="mq-l m-apg" loading="lazy"></li><li><img src="img/logos/value-group.png" alt="Value Group" class="mq-l m-val" loading="lazy"></li></ul>
 </div>
 <h3 class="bsub">Speaking engagements</h3>
 <p class="spk-lede">Keynotes, panels and moderation at leading aviation and government forums worldwide.</p>
-<ul class="spk"><li class="mq-t" data-pending>World Governments Summit</li><li class="mq-t">ICAO</li><li class="mq-t" data-pending>Routes</li><li><img src="img/logos/world-aviation-festival.png" alt="World Aviation Festival" class="mq-l m-waf" loading="lazy"></li><li><img src="img/logos/dubai-airshow.svg" alt="Dubai Airshow" class="mq-l m-das" loading="lazy"></li><li class="mq-t" data-pending>Singapore Airshow</li><li><img src="img/logos/iata.svg" alt="IATA" class="mq-l m-iata" loading="lazy"></li><li><img src="img/logos/aci-world.png" alt="ACI World" class="mq-l m-aci" loading="lazy"></li><li><img src="img/logos/canso.svg" alt="CANSO" class="mq-l m-canso" loading="lazy"></li><li><img src="img/logos/alta.png" alt="ALTA" class="mq-l m-alta" loading="lazy"></li></ul>
+<ul class="spk"><li><img src="img/logos/world-governments-summit.png" alt="World Governments Summit" class="mq-l m-wgs" loading="lazy"></li><li><img src="img/logos/icao.png" alt="ICAO" class="mq-l m-icao" loading="lazy"></li><li><img src="img/logos/routes.png" alt="Routes" class="mq-l m-routes" loading="lazy"></li><li><img src="img/logos/world-aviation-festival.png" alt="World Aviation Festival" class="mq-l m-waf" loading="lazy"></li><li><img src="img/logos/dubai-airshow.svg" alt="Dubai Airshow" class="mq-l m-das" loading="lazy"></li><li><img src="img/logos/singapore-airshow.png" alt="Singapore Airshow" class="mq-l m-sga" loading="lazy"></li><li><img src="img/logos/iata-color.png" alt="IATA" class="mq-l m-iata" loading="lazy"></li><li><img src="img/logos/aci-color.png" alt="ACI World" class="mq-l m-aci" loading="lazy"></li><li><img src="img/logos/canso.svg" alt="CANSO" class="mq-l m-canso" loading="lazy"></li><li><img src="img/logos/alta.png" alt="ALTA" class="mq-l m-alta" loading="lazy"></li></ul>
 <h3 class="bsub">Education</h3>
 <div class="edu-grid">
 <figure class="edu-feat"><img loading="lazy" src="img/p025.jpg" alt="Receiving the International Board Certificate at Swiss Board School" width="1500" height="1000"><figcaption><span class="dg">International Board Certificate</span><b>Swiss Board School</b><span class="ct">With the University of St. Gallen and the University of Lausanne · Switzerland</span></figcaption></figure>
