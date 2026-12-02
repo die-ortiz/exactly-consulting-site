@@ -1417,13 +1417,12 @@ drawHz();addEventListener('resize',drawHz);
  rvs.forEach(function(e){io.observe(e)});
 })();</script>
 
-<script>/* v9: dispara la carga en etapas del panel collab */
+<script>/* v9: dispara la carga en etapas del panel collab, solo con el scroll */
 (function(){var c=document.querySelector('.collab');if(!c)return;
 c.querySelectorAll('.rv').forEach(function(e){e.classList.remove('rv')});
-if(!('IntersectionObserver' in window)){c.classList.add('go');return}
 var m=document.createElement('div');m.setAttribute('aria-hidden','true');m.style.cssText='height:1px;margin-bottom:-1px';c.parentNode.insertBefore(m,c);
-var io=new IntersectionObserver(function(es){if(es[0].isIntersecting||es[0].boundingClientRect.top<0){c.classList.add('go');io.disconnect()}},{rootMargin:'0px 0px -30% 0px'});io.observe(m);
-function chk(){if(c.classList.contains('go')){removeEventListener('scroll',chk);return}if(m.getBoundingClientRect().top<innerHeight*.85){c.classList.add('go');io.disconnect();removeEventListener('scroll',chk)}}addEventListener('scroll',chk,{passive:true});setTimeout(function(){c.classList.add('go')},12000)})();</script>
+function chk(){if(m.getBoundingClientRect().top<innerHeight*.7){c.classList.add('go');removeEventListener('scroll',chk);removeEventListener('resize',chk)}}
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);chk()})();</script>
 <script>/* v8: parallax por capas en el hero (solo escritorio, respeta reducir movimiento) */
 (function(){
  var h=document.querySelector('.hero-a');if(!h||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
