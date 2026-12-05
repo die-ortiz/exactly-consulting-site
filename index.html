@@ -1015,6 +1015,8 @@ footer .ft-brand .logo img{height:60px}
 .sf .hero-a .hmap,.sf .hero-a .cut,.sf .hero-a .hcopy,.sf .hero-a .hname,.sf .hero-a .hbar,.sf .stack>#expertise>.wrap,.sf .horizon{will-change:auto}
 /* v9: mapa del inicio como imagen (mas liviano de dibujar) */
 .hmap img{display:block;width:100%;height:auto}
+/* v9: el globo del contacto se desvanece hacia el pie en lugar de cortarse en linea recta */
+.horizon{-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%);mask-image:linear-gradient(180deg,#000 45%,transparent 100%)}
 </style></head>
 <body>
 <div class="loader" id="loader" aria-hidden="true"><div class="lw"><img src="img/brand/exactly-logo-white.svg" alt="" width="525" height="184" class="lw-img"><span class="lbar"></span></div></div>
